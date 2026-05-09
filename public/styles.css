@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #071420 0%, #121a2c 100%);
+  color: #e6ebf5;
+}
+
+.page-card {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(10, 18, 35, 0.94);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+}
+
+.fullscreen-card {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+.form-card, .section-card {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.98rem;
+}
+
+input[type="text"], input[type="password"], input[type="file"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+}
+
+button, .text-button {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #4f97ff, #1718fb);
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover, .text-button:hover {
+  opacity: 0.95;
+}
+
+.list-card {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 18px;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+}
+
+.status-box {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.08);
+}
+
+.note {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.7);
+}
+
+#gameCanvas {
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 420px;
+  border-radius: 18px;
+  background: #03121f;
+}

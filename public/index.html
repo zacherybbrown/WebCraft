@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebCraft Launcher</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="launcher">
+  <main class="page-card">
+    <header class="page-header">
+      <h1>WebCraft Launcher</h1>
+      <button id="logoutButton" class="text-button">Logout</button>
+    </header>
+
+    <section class="section-card">
+      <h2>Upload game version</h2>
+      <p>Select a local Minecraft version folder and upload it to the server.</p>
+      <form id="uploadForm" class="form-card">
+        <label>
+          Version name
+          <input name="version" id="versionName" placeholder="1.20.2" required />
+        </label>
+        <label>
+          Select folder
+          <input id="gameFolder" type="file" webkitdirectory directory multiple required />
+        </label>
+        <button type="submit">Upload folder</button>
+        <p class="note">This uses directory upload and preserves subfolders.</p>
+      </form>
+    </section>
+
+    <section class="section-card">
+      <h2>Available versions</h2>
+      <div id="versionList" class="list-card">Loading...</div>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
